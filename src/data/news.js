@@ -1,0 +1,147 @@
+// Headlines and images come from Mak-IRO's supplied photo captions.
+// Publication dates and full story text are to be supplied by the Office,
+// so `date` is intentionally left null rather than invented.
+
+export const categories = ['Partnerships', 'Exchange', 'International students', 'Research', 'Events', 'Global stories']
+
+export const news = [
+  {
+    slug: 'mak-uwe-mou',
+    category: 'Partnerships',
+    title: 'Mak and University of the West of England sign MoU to advance research, innovation and skills development',
+    summary: 'A new memorandum of understanding sets out collaboration between Makerere and UWE Bristol across research, innovation and skills development.',
+    image: '/images/mou-uwe.webp',
+    featured: true,
+  },
+  {
+    slug: 'fulbright-fellows',
+    category: 'Research',
+    title: 'Three Mak staff flagged off to the US for the Fulbright Research Fellowship',
+    summary: 'Three members of Makerere staff head to the United States as Fulbright research fellows.',
+    image: '/images/fulbright-fellows.webp',
+    featured: true,
+  },
+  {
+    slug: 'professor-karatas-visiting-scholar',
+    category: 'Global stories',
+    title: 'Professor Karataş on his most productive year as a visiting scholar at Makerere',
+    summary: 'A visiting scholar reflects on a year of research and collaboration hosted at Makerere.',
+    image: '/images/visiting-prof-karatas.webp',
+    featured: true,
+  },
+  {
+    slug: 'norway-exchange-field-learning',
+    category: 'Exchange',
+    title: 'Makerere University hosts exchange students from Norway for field-based learning in Uganda',
+    summary: 'Exchange students from Norway take their studies into the field with Makerere hosts.',
+    image: '/images/exchange-norway-field.webp',
+    featured: true,
+  },
+  {
+    slug: 'chs-lshtm-mou',
+    category: 'Partnerships',
+    title: 'Makerere University CHS and London School of Hygiene & Tropical Medicine strengthen partnership through new MoU',
+    summary: 'The College of Health Sciences and LSHTM renew and extend their long-standing collaboration.',
+    image: '/images/mou-lshtm.webp',
+  },
+  {
+    slug: 'koica-elearning-mou',
+    category: 'Partnerships',
+    title: 'Makerere and KOICA sign MoU to improve e-learning',
+    summary: 'Prof. Barnabas Nawangwe and Dr. JinGo Shon sign a memorandum of understanding to improve e-learning as other officials witness.',
+    image: '/images/mou-koica.webp',
+  },
+  {
+    slug: 'oregon-state-agreement',
+    category: 'Partnerships',
+    title: 'Mak, Oregon State University sign cooperation agreement',
+    summary: 'Makerere and Oregon State University formalise their cooperation with a signed agreement.',
+    image: '/images/mou-oregon-state.webp',
+  },
+  {
+    slug: 'notre-dame-mou',
+    category: 'Partnerships',
+    title: 'Makerere University and University of Notre Dame sign MoU to enhance collaboration',
+    summary: 'Makerere and the University of Notre Dame, Indiana, USA, sign a memorandum of understanding.',
+    image: '/images/mou-notre-dame.webp',
+  },
+  {
+    slug: 'fukui-mou',
+    category: 'Partnerships',
+    title: 'Makerere University signs MoU with Fukui University to enhance research, teacher development and STEM education',
+    summary: 'A partnership with Fukui University in Japan focused on research, teacher development and STEM education.',
+    image: '/images/mou-fukui.webp',
+  },
+  {
+    slug: 'italian-ethnographic-mission-40-years',
+    category: 'Partnerships',
+    title: 'Makerere marks 40 years of cultural and academic cooperation with the Italian Ethnographic Mission',
+    summary: 'Four decades of cultural and academic cooperation between Makerere and the Italian Ethnographic Mission.',
+    image: '/images/italian-ethnographic-mission.webp',
+  },
+  {
+    slug: 'kampala-geopolitics-conference-mou',
+    category: 'Events',
+    title: 'Makerere University and international partners sign MoU for the 9th Kampala Geopolitics Conference',
+    summary: 'Makerere and its international partners sign an agreement to deliver the 9th Kampala Geopolitics Conference.',
+    image: '/images/mou-kampala-geopolitics.webp',
+  },
+  {
+    slug: 'unisa-collaboration',
+    category: 'Partnerships',
+    title: 'Mak & UNISA discuss international collaboration and joint academic interests',
+    summary: 'Makerere and the University of South Africa explore areas of joint academic interest.',
+    image: '/images/delegation-unisa.webp',
+  },
+  {
+    slug: 'prof-jeanne-sorin-visit',
+    category: 'Research',
+    title: 'Prof. Jeanne Sorin visits Makerere University',
+    summary: 'The visit underscores the value of research, graduate training and international collaboration.',
+    image: '/images/visit-prof-sorin.webp',
+  },
+  {
+    slug: 'public-lecture-research-collaboration',
+    category: 'Research',
+    title: 'Research collaboration across borders presents enormous opportunities',
+    summary: 'A public lecture for researchers, faculty and students on working across borders.',
+    image: '/images/public-lecture-research.webp',
+  },
+  {
+    slug: 'for-youth-by-youth-turkey',
+    category: 'Global stories',
+    title: 'Makerere students share experiences, connections and inspiration at inaugural For Youth, By Youth Conference in Turkey',
+    summary: 'Makerere students take part in the first For Youth, By Youth Conference in Türkiye.',
+    image: '/images/youth-conference-turkey.webp',
+  },
+  {
+    slug: 'german-student-experience',
+    category: 'Global stories',
+    title: 'An international student from Germany shares his experience at Makerere University',
+    summary: 'An exchange student from Germany on life and study at Makerere.',
+    image: '/images/life-german-student.webp',
+  },
+  {
+    slug: 'international-students-elections-2026',
+    category: 'International students',
+    title: 'Democracy in action: international students elect new leaders',
+    summary: 'The international student community celebrates after the General International Students Elections 2026.',
+    image: '/images/life-elections-2026.webp',
+  },
+  {
+    slug: 'coping-with-stress-abroad',
+    category: 'International students',
+    title: 'Coping with stress while studying abroad',
+    summary: 'An international students’ session on wellbeing, organised by the Mastercard Foundation.',
+    image: '/images/life-mastercard-session.webp',
+  },
+  {
+    slug: 'orientation-2026-2027',
+    category: 'International students',
+    title: 'International students welcomed for the 2026/2027 academic year',
+    summary: 'Students from across Africa and beyond gather for a group photograph after orientation.',
+    image: '/images/intl-students-orientation-2026.webp',
+  },
+]
+
+export const findStory = (slug) => news.find((n) => n.slug === slug)
